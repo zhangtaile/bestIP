@@ -1,55 +1,55 @@
-47.74.254.191:8900#SG Alibaba Cloud - SG 108.95 ms
-98.70.26.236:443#IN Microsoft Corporation 144.99 ms
-38.180.100.80:443#RS 3NT SOLUTIONS LLP 169.86 ms
-20.235.220.189:443#IN Microsoft Corporation 170.88 ms
-138.124.4.38:443#EE Baykov Ilya Sergeevich 183.81 ms
-87.120.237.36:81#IT G-Core Labs S.A. 185.60 ms
-158.180.231.216:443#IT Oracle Corporation 201.66 ms
-54.229.164.147:8443#IE Amazon.com  Inc. 208.56 ms
-194.0.194.7:443#NL Cloudflare London  LLC 211.58 ms
-185.203.116.174:443#BG Redcluster LTD 224.91 ms
-185.225.68.232:443#HU ATW Internet Kft. 232.18 ms
-139.162.145.35:2053#DE 139.162.0.0/16 243.36 ms
-139.162.133.162:15458#DE 139.162.0.0/16 243.67 ms
-139.162.145.35:8443#DE 139.162.0.0/16 243.83 ms
-94.241.174.229:443#NL Timeweb  LLP 245.59 ms
-158.179.206.143:443#SE oracle 247.27 ms
-139.162.133.162:15675#DE 139.162.0.0/16 251.65 ms
-34.175.202.195:443#ES Google LLC 253.24 ms
-194.58.39.80:443#NL Baxet Group Inc. 255.98 ms
-109.169.76.23:443#GB Iomart Managed Services Limited 258.12 ms
-54.229.164.147:2053#IE Amazon.com  Inc. 259.01 ms
-134.209.148.128:443#IN DigitalOcean  LLC 263.96 ms
-87.251.87.111:443#DE nuxtcloud 277.47 ms
-216.173.71.171:443#LV SIA VEESP 287.16 ms
-185.219.134.25:31564#TR hostigger_datacenter_TR 287.99 ms
-142.93.142.199:8443#NL DigitalOcean  LLC 290.16 ms
-141.98.118.80:443#TR Hostigger INC. 316.15 ms
-82.166.137.24:443#IL ADSL_VIP 317.21 ms
-93.93.119.91:443#ES ARSYS INTERNET S.L.U. 319.07 ms
-212.227.90.142:443#ES IONOS SE 331.36 ms
-148.223.138.11:443#MX Uninet S. A. de C.V. 342.72 ms
-82.148.2.86:443#UZ SERVERCORE UZ Network 354.02 ms
-186.67.70.55:443#CL ENTEL CHILE S.A. 355.22 ms
-130.162.193.183:15401#AU Oracle Public Cloud 385.78 ms
-181.36.229.212:443#DO ALTICE DOMINICANA S.A. 408.96 ms
-103.115.253.253:443#BD Star Internet Service 437.98 ms
-103.81.172.34:443#BD ADN Telecom Ltd. 450.02 ms
-221.125.10.8:57537#HK HGC Global Communications Limited 453.78 ms
-170.64.152.77:7443#AU DigitalOcean  LLC 489.62 ms
-156.154.245.84:443#AE Arbor Cloud 1231.85 ms
-168.138.165.174:443#SG Oracle Public Cloud 1275.85 ms
-185.114.72.31:8443#ES FIRST SERVER  SOCIEDAD LIMITADA 1399.94 ms
-185.114.72.31:2053#ES FIRST SERVER  SOCIEDAD LIMITADA 1449.12 ms
-141.147.10.210:8881#DE Oracle Corporation 2208.03 ms
-125.7.24.251:443#AU Macquarie Telecom Failed
-152.67.101.72:23010#AU Oracle Public Cloud Failed
-185.82.218.224:443#BG ITLDC EU2.SOF Datacenter Network Failed
-185.82.218.224:9443#BG ITLDC EU2.SOF Datacenter Network Failed
-185.82.218.224:8443#BG ITLDC EU2.SOF Datacenter Network Failed
-195.133.65.232:443#DE CHSL ONE LTD Failed
-103.13.208.242:443#GB O.M.C. COMPUTERS & COMMUNICATIONS LTD Failed
-219.76.13.166:443#HK Hong Kong Telecommunications (HKT) Limited Mass Internet Failed
-219.76.13.181:443#HK Hong Kong Telecommunications (HKT) Limited Mass Internet Failed
-202.83.24.75:443#IN Broad Band Internet Service Provider  India Failed
-129.152.2.127:1488#IT Oracle Corporation Failed
+152.69.229.175:22558#KR Oracle Corporation 85.15 ms
+144.24.87.69:50001#KR Oracle Corporation 88.43 ms
+152.67.211.114:58337#KR Oracle Public Cloud 93.35 ms
+47.74.254.191:8900#SG Alibaba Cloud - SG 95.51 ms
+45.77.25.6:27854#JP Vultr Holdings  LLC 137.37 ms
+158.101.154.245:47001#JP Oracle Public Cloud 145.30 ms
+91.107.166.26:8888#DE Hetzner Online GmbH 157.25 ms
+116.203.58.165:443#DE Hetzner Online GmbH 158.84 ms
+185.195.69.200:8443#CH Datasource AG 163.22 ms
+138.2.18.82:8880#JP Oracle Corporation 165.55 ms
+51.38.44.17:443#FR OVH SAS 165.65 ms
+89.110.115.110:8443#NL SERVERS TECH FZCO 167.62 ms
+195.123.219.254:1445#NL Green Floid LLC 167.68 ms
+80.85.246.195:2053#NL Amsterdam  Netherlands 168.47 ms
+212.22.74.89:443#NL Baykov Ilya Sergeevich 169.91 ms
+89.110.68.158:443#NL Amsterdam  Netherlands 170.75 ms
+89.110.89.229:2053#RU Hosting technology LTD 171.36 ms
+18.184.27.249:443#DE A100 ROW GmbH 173.16 ms
+206.223.84.247:443#US Atlantic Cellular Management Company 174.10 ms
+3.68.62.122:443#DE A100 ROW GmbH 174.89 ms
+91.107.166.111:2053#DE Hetzner Online GmbH 179.10 ms
+146.59.19.208:8443#PL OVH Sp. z o. o. 180.21 ms
+145.239.88.255:8443#PL OVH VPS WAW 180.75 ms
+45.154.35.160:443#NL SkyCore Technologies L.L.C-FZ 182.43 ms
+35.157.240.237:443#DE A100 ROW GmbH 187.29 ms
+193.124.92.170:443#DE GLB Bulut Teknolojisi Limited Sirketi 187.88 ms
+3.67.232.136:443#DE Amazon Data Services Ireland Ltd 190.54 ms
+88.218.248.195:443#NL GLB Bulut Teknolojisi Limited Sirketi 192.04 ms
+188.225.34.155:443#RU TimeWeb Ltd. 193.17 ms
+89.110.120.140:2053#NL Amsterdam  Netherlands 193.43 ms
+23.94.43.51:443#US RackNerd LLC 193.91 ms
+3.68.31.54:443#DE Amazon Data Services Ireland Ltd 194.84 ms
+91.107.166.26:2053#DE Hetzner Online GmbH 196.01 ms
+162.219.120.218:443#US Cluster Logic Inc 196.15 ms
+88.218.76.170:443#FR RACKNERD-FR 196.48 ms
+89.168.68.57:2053#DE Oracle Svenska AB 197.89 ms
+89.110.89.229:8443#RU Hosting technology LTD 201.36 ms
+91.245.225.69:443#CH GLB Bulut Teknolojisi Limited Sirketi 202.72 ms
+220.84.186.17:12568#KR Korea Telecom 203.20 ms
+87.120.237.36:81#IT G-Core Labs S.A. 203.61 ms
+18.159.105.97:443#DE A100 ROW GmbH 204.20 ms
+18.184.55.249:443#DE A100 ROW GmbH 204.69 ms
+91.107.166.111:8888#DE Hetzner Online GmbH 205.19 ms
+18.192.93.64:443#DE A100 ROW GmbH 208.03 ms
+212.34.153.65:443#NL Amsterdam  Netherlands 208.84 ms
+23.95.61.179:15160#US RackNerd LLC 209.99 ms
+54.229.164.147:2053#IE Amazon.com  Inc. 210.56 ms
+213.170.157.1:443#US RedShield Security Ltd 210.62 ms
+89.22.234.0:2053#FI AEZA GROUP LLC 211.71 ms
+158.180.49.11:8443#DE oracle 212.53 ms
+72.13.122.137:443#US Total Uptime Technologies LLC 213.62 ms
+138.2.74.219:28616#SG Cloudflare London  LLC 213.90 ms
+37.48.90.120:443#NL LeaseWeb Netherlands B.V. 214.60 ms
+23.95.18.12:18443#US RackNerd LLC 215.91 ms
+146.0.73.202:443#NL HOSTKEY B.V. 216.87 ms
