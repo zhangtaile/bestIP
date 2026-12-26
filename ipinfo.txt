@@ -48,3 +48,14 @@
 82.64.120.239:443#FR Free SAS 243.61 ms
 80.211.27.249:443#IT Aruba SpA  Cloud Services DC1 251.42 ms
 162.83.155.58:443#US Verizon Business 252.41 ms
+98.70.26.236:443#IN Microsoft Corporation 141.90 ms
+20.219.46.208:8443#IN Microsoft Corporation 170.50 ms
+20.235.220.189:443#IN Microsoft Corporation 177.53 ms
+20.174.15.226:443#AE Microsoft Corporation 177.63 ms
+20.106.211.232:443#US Microsoft Corporation 224.12 ms
+98.71.98.200:443#IE Microsoft Corporation 255.64 ms
+168.63.58.43:4427#IE Microsoft Corporation 256.76 ms
+40.113.0.82:4469#IE Microsoft Corporation 260.42 ms
+72.146.234.10:443#IT Microsoft Corporation 267.33 ms
+4.232.64.201:443#IT Microsoft Corporation 271.00 ms
+52.169.34.106:443#IE Microsoft Corporation 278.46 ms
