@@ -10,7 +10,7 @@ echo "--- 正在删除旧的 proxyList.txt ---"
 rm -f proxyList.txt
 
 echo "--- 正在从 GitHub 下载最新的 proxyList.txt ---"
- if wget https://raw.githubusercontent.com/FoolVPN-ID/Nautica/refs/heads/main/proxyList.txt; then
+if wget -O proxyList.txt https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/edge/assets/REvil-proxies.csv; then
     echo "下载成功。"
 else
     echo "下载失败，请检查网络连接。"
@@ -27,7 +27,7 @@ else
     echo "--- 正在运行延迟测试 (所有地区) ---"
 fi
 
-python3 ./latency.py -t 20 $REGION_ARG
+python3 ./latency.py -t 50 --timeout 2.0 $REGION_ARG
 
 echo "--- 正在提取前 55 行到 ipinfo.txt ---"
 head -n 55 latencyresult.txt > ipinfo.txt

@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/FoolVPN-ID/Nautica/refs/heads/main/proxyList.txt
+https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/edge/assets/REvil-proxies.csv
