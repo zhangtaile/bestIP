@@ -63,3 +63,15 @@ python latency.py -i my_proxies.txt -t 20 -l 5
 *   **#** 后面是原始输入中的备注信息。
 *   **ms** 前的数值为多轮测试中的**最大延迟**（取最大值是为了提供更可靠的性能预期）。
 *   **Failed** 表示至少有一轮连接超时或被拒绝（严格模式，一票否决）。
+
+## 🎯 精选纯净节点 (`select_clean.py` & `update.sh`)
+
+`update.sh` 会自动拉取最新数据源、执行 `latency.py` 全量测速，再调用 `select_clean.py` 从测速结果中筛选 50 个综合最优节点写入 `ipinfo.txt`：
+*   仅保留 **443 端口**、唯一 IP、且无同 `/24` 网段重复。
+*   自动排除中国大陆（CN）、受限地区（RU/BY/IR/SY）以及高滥用大厂云/机场段 ASN。
+*   优先保留本土宽带 ISP 与欧洲冷门优质机房，并执行 **5 轮实时 TCP 严格复测**（综合延迟与抖动排序）。
+
+也可单独运行：
+```bash
+python3 select_clean.py -i latencyresult.txt -o ipinfo.txt -n 50
+```
