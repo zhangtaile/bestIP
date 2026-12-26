@@ -103,17 +103,12 @@ def save_results(results: Dict[str, List[float]], output_filename: str) -> None:
     """
     Calculates max latency and saves sorted results to the output file.
     """
-    # Calculate the maximum latency for each address
+    # Calculate the maximum latency for each address (strict mode: any failure marks as Failed)
     max_latencies: Dict[str, float] = {}
     for address, latencies in results.items():
-        if latencies:
-            # Filter out failures (inf) unless all failed
-            valid_latencies = [latency for latency in latencies if latency != float('inf')]
-            if valid_latencies:
-                # Use max latency of successful attempts to be conservative
-                max_latencies[address] = max(valid_latencies)
-            else:
-                max_latencies[address] = float('inf')
+        if latencies and all(latency != float('inf') for latency in latencies):
+            # Use max latency of all attempts to be conservative
+            max_latencies[address] = max(latencies)
         else:
             max_latencies[address] = float('inf')
 
