@@ -1,61 +1,61 @@
-149.104.6.130:443#HK RM301K3FHONGKONG TRADE CENTRE 63.98 ms
-124.244.55.157:443#HK Hong Kong Broadband Network Ltd 65.19 ms
-210.138.37.53:443#JP CDNetworks co Ltd 104.59 ms
-167.88.185.42:443#JP 2EZ Network Inc 122.64 ms
-156.154.245.83:443#AE Arbor Cloud 123.30 ms
-133.117.72.96:443#JP GMO Internet Inc 123.98 ms
-132.243.30.210:443#JP FIRST SERVER SOCIEDAD LIMITADA 127.00 ms
-78.17.180.84:443#ES Snowd Security OU 166.98 ms
-144.124.245.51:443#NL Amsterdam Netherlands 169.23 ms
-144.124.255.136:443#NL Amsterdam Netherlands 169.30 ms
-147.45.125.231:443#US Huize Holdings LLC 188.82 ms
-195.246.231.224:443#IS 1984 ehf 193.06 ms
-199.68.196.203:443#CH Datasource AG 194.48 ms
-107.161.160.91:443#FR YottaSrc Hosting and Cloud Service 196.75 ms
-91.92.143.196:443#CH Exoscale Open Cloud MUC1 198.54 ms
-193.181.213.180:443#DK Webdock AS44803 198.69 ms
-50.7.5.156:443#IE FDCserversnet 204.36 ms
-143.20.82.16:443#NL Hosting Big Data BV 204.43 ms
-152.53.60.131:443#NL Anexia Holding GmbH 204.43 ms
-185.106.96.136:443#US EGIHosting 204.80 ms
-92.113.149.59:443#DK Webdockio ApS 205.01 ms
-194.60.86.236:443#GB Clouvider Limited 205.66 ms
-45.59.131.117:443#AU Mammoth Media Pty Ltd 206.12 ms
-193.180.211.23:443#DK Webdockio ApS 206.38 ms
-108.61.164.231:443#NL JW Lucasweg 35 207.20 ms
-132.243.251.194:443#NL Baxet Group Inc 207.26 ms
-193.181.218.67:443#DK Webdock AS44803 207.47 ms
-80.211.205.61:443#CZ INTERNET CZ as 207.66 ms
-149.154.157.213:443#IT EDIS Infrastructure in Italy 208.37 ms
-154.23.172.132:443#US KURUN CLOUD INC 209.70 ms
-80.211.200.113:443#CZ INTERNET CZ as 210.32 ms
-138.124.126.153:443#DE Digital Hosting Provider LLC 211.83 ms
-80.211.27.249:443#IT Aruba SpA  Cloud Services DC1 214.31 ms
-24.84.0.55:443#CA Shaw Communications 215.70 ms
-95.85.227.204:443#PL 1Cent Host 217.92 ms
-82.126.161.49:443#FR Orange SA 219.03 ms
-95.215.244.116:443#KG Skynet Telecom LLC 220.03 ms
-192.167.9.57:443#IT Consortium GARR 220.54 ms
-185.34.52.147:443#LT UAB ESNET 222.51 ms
-37.252.189.207:443#AT IPAX GmbH 227.88 ms
-179.237.87.154:443#CH Infomaniak Network SA 228.28 ms
-94.177.160.180:443#IT Aruba SpA  Cloud Services IT1 228.87 ms
-188.190.3.42:443#LT EDIS IPv6 Infrastructure in Lithuania 230.12 ms
-84.32.97.162:443#LT Private Customer 230.40 ms
-151.236.5.78:443#AT EDIS IPv6 Infrastructure in Austria 233.91 ms
-143.20.160.37:443#DE Private Customer 235.00 ms
-195.231.65.208:443#IT Aruba SpA 235.23 ms
-89.147.111.185:443#IS 1984 ehf 235.61 ms
-151.236.8.98:443#AT EDIS IPv6 Infrastructure in Austria 239.13 ms
-162.230.251.4:443#US ATT Enterprises LLC 246.94 ms
-98.70.26.236:443#IN Microsoft Corporation 156.22 ms
-20.219.46.208:8443#IN Microsoft Corporation 163.21 ms
-20.235.220.189:443#IN Microsoft Corporation 165.65 ms
-20.174.15.226:443#AE Microsoft Corporation 176.99 ms
-20.106.211.232:443#US Microsoft Corporation 234.16 ms
-4.232.64.201:443#IT Microsoft Corporation 254.81 ms
-72.146.234.10:443#IT Microsoft Corporation 260.52 ms
-40.113.0.82:4443#IE Microsoft Corporation 263.56 ms
-168.63.58.43:4505#IE Microsoft Corporation 268.65 ms
-98.71.98.200:8443#IE Microsoft Corporation 270.57 ms
-52.169.34.106:443#IE Microsoft Corporation 311.18 ms
+210.138.37.53:443#JP CDNetworks co Ltd 57.30 ms
+124.244.55.157:443#HK Hong Kong Broadband Network Ltd 57.92 ms
+160.16.123.110:443#JP SAKURA Internet Inc 73.98 ms
+160.16.103.102:443#JP SAKURA Internet Inc 80.18 ms
+156.154.245.84:443#AE Arbor Cloud 112.10 ms
+133.117.72.96:443#JP GMO Internet Inc 123.43 ms
+80.211.205.61:443#CZ INTERNET CZ as 146.89 ms
+144.31.0.134:443#PL H2NEXUS Warsaw Network 151.55 ms
+144.124.255.136:443#NL Amsterdam Netherlands 152.94 ms
+45.59.131.117:443#AU Mammoth Media Pty Ltd 160.33 ms
+154.23.161.63:443#US KURUN CLOUD INC 164.25 ms
+192.167.9.57:443#IT Consortium GARR 168.54 ms
+188.190.3.42:443#LT EDIS IPv6 Infrastructure in Lithuania 169.28 ms
+103.63.30.230:443#CH Prinode AB 179.44 ms
+216.131.127.149:443#US Strong Technology LLC 185.11 ms
+23.246.167.8:443#US ATT Enterprises LLC 188.38 ms
+107.161.160.91:443#FR YottaSrc Hosting and Cloud Service 188.49 ms
+45.59.124.103:443#CH RouterHosting LLC 189.62 ms
+143.20.160.48:443#DE Private Customer 190.06 ms
+193.180.211.40:443#DK Webdockio ApS 190.14 ms
+144.225.187.240:443#US Private Customer 190.92 ms
+154.41.80.153:443#US Cogent Communications LLC 192.02 ms
+138.226.220.233:443#NL Hosting Provider Virterion LLC 192.92 ms
+130.185.249.139:443#GB Clouvider Limited 194.55 ms
+193.180.212.25:443#DK Webdockio ApS 195.82 ms
+38.54.112.218:443#MY Kaopu Cloud HK Limited 196.06 ms
+64.188.81.151:443#SE 1Cent Host 198.91 ms
+194.87.47.165:443#IT Baxet Group Inc 203.54 ms
+185.148.146.9:443#BG Belcloud LTD 203.93 ms
+78.17.159.204:443#PL Snowd Security OU 203.98 ms
+202.181.177.116:443#SE Privex Sweden General Customers 204.03 ms
+151.245.92.236:443#NL HOSTKEY BV 208.49 ms
+37.122.148.17:443#FR ROCKHOSTER PRIVATE LIMITED 208.84 ms
+193.181.218.67:443#DK Webdock AS44803 208.88 ms
+138.124.7.136:443#FI WAIcore Ltd 209.99 ms
+146.103.96.164:443#NL Amsterdam Netherlands 211.51 ms
+80.211.200.113:443#CZ INTERNET CZ as 211.96 ms
+78.17.180.84:443#ES Snowd Security OU 218.17 ms
+83.228.240.71:443#CH Infomaniak Network SA 219.18 ms
+82.126.161.49:443#FR Orange SA 222.42 ms
+151.236.5.78:443#AT EDIS IPv6 Infrastructure in Austria 226.50 ms
+5.175.236.58:443#SE Switzerland infrastructure 230.73 ms
+24.84.0.55:443#CA Shaw Communications 230.82 ms
+125.7.24.251:443#AU Macquarie Telecom 234.32 ms
+83.228.222.61:443#CH Infomaniak Network SA 235.01 ms
+80.211.79.108:443#IT Aruba SpA 235.04 ms
+174.4.69.68:443#CA Shaw Communications 239.69 ms
+193.181.213.180:443#DK Webdock AS44803 242.85 ms
+94.177.160.180:443#IT Aruba SpA  Cloud Services IT1 245.73 ms
+80.211.27.249:443#IT Aruba SpA  Cloud Services DC1 249.27 ms
+98.70.26.236:443#IN Microsoft Corporation 131.93 ms
+20.235.220.189:443#IN Microsoft Corporation 157.69 ms
+20.219.46.208:8443#IN Microsoft Corporation 160.34 ms
+20.174.15.226:443#AE Microsoft Corporation 172.81 ms
+20.106.211.232:443#US Microsoft Corporation 212.67 ms
+40.113.0.82:4450#IE Microsoft Corporation 247.14 ms
+72.146.234.10:443#IT Microsoft Corporation 247.18 ms
+168.63.58.43:4481#IE Microsoft Corporation 249.58 ms
+4.232.64.201:443#IT Microsoft Corporation 266.75 ms
+98.71.98.200:443#IE Microsoft Corporation 271.06 ms
+52.169.34.106:8443#IE Microsoft Corporation 303.33 ms
