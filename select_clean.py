@@ -200,28 +200,6 @@ def probe_node(
     return rec, True, max(lats), max(lats) - min(lats)
 
 
-def collect_microsoft_nodes(
-    records: List[Record], existing_ips: set
-) -> List[Record]:
-    """Collect unique Microsoft Corporation nodes (prefer 443 or lowest latency)."""
-    ms_by_ip = {}
-    for rec in records:
-        ip, port, _, asn, lat = rec
-        if asn != "Microsoft Corporation" or ip in existing_ips:
-            continue
-        if ip not in ms_by_ip:
-            ms_by_ip[ip] = rec
-        else:
-            cur = ms_by_ip[ip]
-            if (
-                (port == 443 and cur[1] != 443 and lat <= cur[4] + 15.0)
-                or (port == cur[1] and lat < cur[4])
-                or (cur[1] != 443 and port != 443 and lat < cur[4])
-            ):
-                ms_by_ip[ip] = rec
-    return sorted(ms_by_ip.values(), key=lambda r: r[4])
-
-
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Select clean, stable, low-latency proxies from latencyresult.txt"
@@ -235,11 +213,6 @@ def main() -> None:
     parser.add_argument("--max-latency", type=float, default=260.0, help="Initial max latency filter in ms (default: 260)")
     parser.add_argument("--max-per-country", type=int, default=6, help="Max nodes per country in strict pass (default: 6)")
     parser.add_argument("--max-per-asn", type=int, default=2, help="Max nodes per ASN in strict pass (default: 2)")
-    parser.add_argument(
-        "--no-include-microsoft",
-        action="store_true",
-        help="Do not append unique Microsoft Corporation nodes",
-    )
     args = parser.parse_args()
 
     if not os.path.exists(args.input):
@@ -288,25 +261,16 @@ def main() -> None:
     selected = verified[: args.count]
     selected.sort(key=lambda x: x[2])
 
-    ms_appended: List[Record] = []
-    if not args.no_include_microsoft:
-        existing_ips = {x[0][0] for x in selected}
-        ms_appended = collect_microsoft_nodes(records, existing_ips)
-
     with open(args.output, "w", encoding="utf-8") as f:
         for rec, _, max_l, _ in selected:
             ip, port, country, asn, _ = rec
             f.write(f"{ip}:{port}#{country} {asn} {max_l:.2f} ms\n")
-        for rec in ms_appended:
-            ip, port, country, asn, lat = rec
-            f.write(f"{ip}:{port}#{country} {asn} {lat:.2f} ms\n")
 
-    if selected or ms_appended:
-        lats = [x[2] for x in selected] + [r[4] for r in ms_appended]
-        countries = Counter([x[0][2] for x in selected] + [r[2] for r in ms_appended])
+    if selected:
+        lats = [x[2] for x in selected]
+        countries = Counter(x[0][2] for x in selected)
         logger.info(
-            f"Saved {len(selected)} clean + {len(ms_appended)} Microsoft proxies "
-            f"(total {len(selected) + len(ms_appended)}) to '{args.output}' "
+            f"Saved {len(selected)} clean proxies to '{args.output}' "
             f"(min {min(lats):.2f} ms, median {statistics.median(lats):.2f} ms, "
             f"max {max(lats):.2f} ms, {len(countries)} countries)."
         )
