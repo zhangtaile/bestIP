@@ -30,8 +30,8 @@ fi
 
 python3 ./latency.py -t 50 --timeout 2.0 $REGION_ARG
 
-echo "--- 正在综合筛选 50 个高纯净度/高稳定性节点到 ipinfo.txt ---"
-python3 ./select_clean.py -i latencyresult.txt -o ipinfo.txt -n 50
+echo "--- 正在提取延迟最短的 50 个节点到 ipinfo.txt ---"
+awk '!/ Failed$/ { print; if (++n == 50) exit }' latencyresult.txt > ipinfo.txt
 
 echo "--- 正在提交更改到 Git ---"
 git add .
